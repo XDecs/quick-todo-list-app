@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Quick Todo List App - Student Learning Project
 
 Welcome to the **Quick Todo List App** - a beginner-friendly React Native project using Expo! This repository is designed to help students learn mobile app development with React Native and Expo Go.
@@ -209,3 +210,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **Happy Coding! 🚀**
 
 Remember: The best way to learn is by experimenting and building. Don't be afraid to break things - that's how you learn!
+=======
+# quick-todo-list-app
+This is a begginer project for students, they can start exploring Expo Go + React Native
+>>>>>>> e1a3ad54ea5cc9d9b9351ce0d50eca42b888dd3a
